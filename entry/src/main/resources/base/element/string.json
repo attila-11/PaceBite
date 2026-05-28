@@ -1,0 +1,44 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "PaceBite"
+    },
+    {
+      "name": "reason_sensor",
+      "value": "PaceBite needs sensor access to detect your eating pace."
+    },
+    {
+      "name": "pace_label_idle",
+      "value": "Ready to Eat"
+    },
+    {
+      "name": "pace_label_observing",
+      "value": "Observing..."
+    },
+    {
+      "name": "pace_label_relaxed",
+      "value": "Pace: Relaxed"
+    },
+    {
+      "name": "pace_label_fast",
+      "value": "Pace: FAST!"
+    },
+    {
+      "name": "btn_start",
+      "value": "Start Meal"
+    },
+    {
+      "name": "btn_end",
+      "value": "End Meal"
+    }
+  ]
+}
